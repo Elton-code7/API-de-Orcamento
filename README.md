@@ -2,7 +2,7 @@
 
 API de estudo que recebe um comando em texto ou um arquivo de áudio, interpreta a intenção com IA, executa ferramentas Java e consulta ou registra receitas e despesas. O dinheiro é representado em **reais (BRL)**. Não há conexão bancária, pagamento nem transferência real: são registros de orçamento pessoal.
 
-Este é um projeto completo e independente, criado a partir do enunciado. Nenhum repositório-base ou código das aulas foi fornecido. A aplicação é uma API; use curl, Postman ou outro cliente HTTP. Não inclui interface web.
+Este é um projeto completo e independente, criado a partir do enunciado. A Dio.me forneceu repositório-base e código das aulas foram fornecido. A aplicação é uma API; use curl, Postman ou outro cliente HTTP. Não inclui interface web.
 
 ## O que o projeto faz
 
